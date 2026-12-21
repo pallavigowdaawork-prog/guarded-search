@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The shelf: a guarded-search demo</title>
+<link rel="stylesheet" href="shelf.css">
+<script src="shelf.js" defer></script>
+</head>
+<body>
+<div class="room">
+  <header>
+    <h1>One wiki, three people, one search</h1>
+    <p>A demo of <strong>guarded-search</strong>, a Spring Boot library (<a href="README.md">README</a>): choose who is asking, and, in this demo only, the pages they may not read are turned to face the wall.</p>
+  </header>
+
+  <form id="ask">
+    <fieldset id="people"><legend class="vh">Who is asking</legend></fieldset>
+    <label for="question">asks</label>
+    <input id="question" name="q" type="text" maxlength="300" required autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <p class="samples"><span id="samples"></span></p>
+
+  <div id="shelves"></div>
+  <ul id="legend" class="legend"></ul>
+  <p class="demo-note">The turned books are drawn by this demo, which reads every page's permissions to draw them. Search results never include or mention a page the person cannot read.</p>
+</div>
+
+<main class="pages" aria-live="polite">
+  <div id="results-body"></div>
+</main>
+</body>
+</html>

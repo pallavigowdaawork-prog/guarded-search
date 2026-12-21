@@ -1,0 +1,59 @@
+onboarding | group:all-staff
+# New starter checklist
+On day one collect your laptop from the front desk, set up two-factor sign-in, and meet your buddy. In the first week book the security awareness session and read the code of conduct.
+===
+holiday-calendar | group:all-staff
+# Office holidays this year
+The office is closed on 1 January, 26 January, 15 August, 2 October and 25 December. Teams that support customers keep a rota on the days around these dates.
+===
+expenses-policy | group:all-staff
+# Travel and expenses
+Book travel through the company portal. Meals are reimbursed up to 1,500 rupees a day. Claims need a receipt and must be filed within thirty days of the trip.
+===
+canteen-menu | group:all-staff
+# Canteen menu this week
+Monday dal and rice, Tuesday vegetable biryani, Wednesday pasta, Thursday rajma and roti, Friday khichdi with curd. Fresh fruit is available every afternoon.
+===
+deploy-runbook | group:engineering
+# How to deploy the payments service
+Merge to main, wait for the green build, then run the release job. Roll back by redeploying the previous tag. Never deploy on a Friday afternoon unless a customer outage forces it.
+===
+incident-postmortem | group:engineering
+# Postmortem: database outage in March
+The primary database ran out of disk after a log table grew unchecked. We added disk alerts at seventy percent, a retention job for logs, and a weekly capacity review.
+===
+on-call-rota | group:engineering
+# On-call rota and escalation
+Each engineer is on call one week in six. Page the secondary after fifteen minutes without an answer. Handover happens on Monday at ten in the stand-up channel.
+===
+quarterly-budget | group:finance
+# Quarterly budget and forecast
+Revenue is forecast to grow eight percent next quarter. Cloud spend is the largest cost line after salaries, and hiring is frozen outside engineering until the review in July.
+===
+vendor-contracts | group:finance
+# Vendor contracts under negotiation
+The cloud hosting contract renews in September and we are asking for a fifteen percent discount for a three-year commitment. The office lease renewal is still open.
+===
+audit-findings | group:finance
+# External audit findings
+The auditors found two late expense approvals and one missing purchase order. Both are corrected, and approvals now require a manager sign-off before payment.
+===
+salary-bands | group:hr
+# Salary bands and raises
+Engineering levels one to five range from eight to sixty lakh rupees a year. Raises this cycle are capped at ten percent, with a pool of two percent set aside for promotions.
+===
+performance-reviews | group:hr
+# Performance review calendar
+Self reviews are due on 5 June and manager reviews on 19 June. Calibration meetings are held by the leadership team before ratings are shared with employees.
+===
+layoff-plan | group:hr
+# Restructuring plan, strictly confidential
+If the funding round fails, the plan is to reduce the sales team by twenty percent in the autumn. Nothing may be shared before the board decides.
+===
+asha-development-plan | user:asha
+# Personal development plan for Asha
+Asha has asked to move from backend work into architecture next year and will shadow the principal engineer. A mentoring budget has been agreed.
+===
+bilal-offer-letter | user:bilal
+# Draft promotion for Bilal
+Bilal is proposed for senior finance manager with a twelve percent raise, subject to approval by the chief financial officer.
