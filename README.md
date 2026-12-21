@@ -20,7 +20,7 @@ The demo is one page, "the shelf": 15 invented wiki pages stand as books, colour
 
 ## Use in an application
 
-Java 21, Spring Boot 4.2.0, Spring AI 2.1.0, Postgres 18 with pgvector 1.0.0 (image `pgvector/pgvector:1.0.0-pg18`).
+Java 21, Spring Boot 4.2, Spring AI 2.1, Postgres 18 with pgvector 1.0.0 (image `pgvector/pgvector:1.0.0-pg18`).
 
 Not published anywhere yet. Install it into your local Maven repository, then depend on it:
 
